@@ -1,0 +1,5 @@
+{
+  "name": "CitizenSOS",
+  "description": "Your AI guide in any emergency. Report emergencies and get guided to safety.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}
